@@ -1,9 +1,9 @@
 # Welcome to MentorConnect Development Wiki 🚀
 
-**Tagline:** Find a mentor. Grow together.
+> **Tagline:** Find a mentor. Grow together.
 
 ## 📋 Project Overview
-[cite_start]MentorConnect is a comprehensive platform connecting mentors and mentees for structured learning, guidance, and skill development[cite: 3]. Our goal for **Phase 1** is to build a functional MVP that handles user accounts, matching, and basic progress tracking.
+MentorConnect is a comprehensive platform connecting mentors and mentees for structured learning, guidance, and skill development. Our goal for **Phase 1** is to build a functional MVP that handles user accounts, matching, and basic progress tracking.
 
 ---
 
@@ -33,19 +33,19 @@ We are currently focusing on these four core modules:
 ---
 
 ## 🛠️ Tech Stack & Architecture
-* [cite_start]**Frontend:** Angular (Standalone Components) [cite: 33]
-* [cite_start]**Styling:** Tailwind CSS (Utility-first) [cite: 34]
-* [cite_start]**Backend:** Firebase (Auth, Firestore, Storage) [cite: 35]
-* [cite_start]**Routing:** Angular Router [cite: 36]
+* **Frontend:** Angular (Standalone Components)
+* **Styling:** Tailwind CSS (Utility-first)
+* **Backend:** Firebase (Auth, Firestore, Storage)
+* **Routing:** Angular Router
 
 ---
 
 ## ⚡ Getting Started
-[cite_start]Follow these steps to set up your local environment [cite: 1018-1023]:
+Follow these steps to set up your local environment:
 
 ```bash
 # 1. Clone the repository
-git clone <repository-url>
+git clone git@github.com:miltonthefirst/MentorConnect.git
 
 # 2. Install dependencies
 npm install
