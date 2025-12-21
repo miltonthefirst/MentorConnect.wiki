@@ -2,7 +2,7 @@
 
 ## 👷 Assigned Users
 * **Lead:** @miltonthefirst
-* **Dev:** 
+* **Dev:** @okunalucky, @imsrkulkarni
 
 ## 📝 Overview
 This module handles user registration, login, and the critical "Onboarding" step where we capture user roles (Mentee vs. Mentor) and preferences to facilitate matching.
