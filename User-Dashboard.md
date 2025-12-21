@@ -2,7 +2,7 @@
 
 ## 👷 Assigned Users
 * **Lead:** @miltonthefirst
-* **Dev:** 
+* **Dev:** @Shantel300, @Kim-07-sags(Tinevimbo)
 
 ## 📝 Overview
 The dashboard is the central hub. It changes slightly based on if the user is a Mentee or a Mentor, but the layout remains consistent.
