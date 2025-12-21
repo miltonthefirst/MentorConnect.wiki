@@ -2,7 +2,7 @@
 
 ## 👷 Assigned Users
 * **Lead:** @miltonthefirst
-* **Dev:**
+* **Dev:** @Kefilwestill , @meltingwax-19(Gad)
 
 ## 📝 Overview
 A browsable list of mentors allowing mentees to filter by skill and send connection requests.
