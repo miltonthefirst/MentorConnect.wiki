@@ -2,7 +2,7 @@
 
 ## 👷 Assigned Users
 * **Lead:** @miltonthefirst
-* **Dev:** 
+* **Dev:** @tinaye3434, @Leehon008, @Dephney
 
 ## 📝 Overview
 The system that allows mentees to view their roadmap, mark tasks as complete, and visualize their growth.
